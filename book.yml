@@ -1,0 +1,20 @@
+slug: tafsir-ahl-al-bayt
+source_id: 15823
+source_key: "15823-ar-tafsir"
+title:
+  original: "تفسير اهل البيت عليهم السلام"
+  en: "Tafsir Ahl al-Bayt"
+author:
+  original: "نجاح الطائی"
+language: "ar"
+volume_count: 25
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
