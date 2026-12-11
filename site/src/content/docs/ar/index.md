@@ -6,11 +6,8 @@ hero:
   title: "تفسیر أهل البیت علیهم السلام المجلد 1"
   tagline: "568 فصلاً · 10002 صفحة طباعية · 16113 حاشية"
   actions:
-    - text: تنزيل EPUB
-      link: https://github.com/OpenShiaLib/tafsir-ahl-al-bayt/releases/latest/download/tafsir-ahl-al-bayt-ar.epub
-      icon: download
-    - text: تنزيل PDF
-      link: https://github.com/OpenShiaLib/tafsir-ahl-al-bayt/releases/latest/download/tafsir-ahl-al-bayt-ar.pdf
+    - text: تنزيل المجلدات (ZIP)
+      link: https://github.com/OpenShiaLib/tafsir-ahl-al-bayt/releases/latest/download/tafsir-ahl-al-bayt-ar-volumes.zip
       icon: download
 ---
 
